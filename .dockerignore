@@ -1,0 +1,8 @@
+/.git
+/.gradle
+/.idea
+/build
+/md
+/application-local-db.properties
+.env
+.env.*
